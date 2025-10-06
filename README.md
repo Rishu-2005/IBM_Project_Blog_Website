@@ -1,4 +1,4 @@
-# 📝 Full Stack Blog Website
+# 📝 Blogify
 
 A simple and functional full-stack blog website built using **Node.js**, **Express**, **MongoDB**, and **EJS** templating. It supports full CRUD operations, user authentication with JWT, and an admin dashboard for managing blog posts.
 
